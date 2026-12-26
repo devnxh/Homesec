@@ -1,0 +1,7 @@
+# Publish source only. Runtime data and new file types require explicit review.
+*
+!/.gitignore
+!/*.py
+!/README.md
+!/requirements.txt
+!/dashboard.html
