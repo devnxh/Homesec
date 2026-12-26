@@ -6,6 +6,17 @@ HomeSec is a home-network monitor built for a diskless Alpine Linux server. It k
 
 *The running demo shows 48 synthetic speed tests and three example devices. The usage cards show the same 1.10 GB because the fixture contains a single day of data.*
 
+## Server hardware
+
+The HomeSec server boots Alpine Linux in diskless mode and keeps its monitoring history on USB.
+
+| Component | Original deployment |
+| --- | --- |
+| Processor | Intel Core 2 Duo E7500 |
+| Memory | 2 GB RAM |
+| Boot and persistent storage | 16 GB USB flash drive, FAT32 |
+| Operating system | Alpine Linux 3.25 with OpenRC |
+
 ## Run it locally
 
 You need Git and Python 3.10 or newer. Clone the project and enter its directory.
